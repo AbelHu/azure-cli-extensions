@@ -11,6 +11,7 @@ To release a new version, please select a new version number (usually plus 1 to 
 
 Pending
 +++++++
+* Fix `--azure-keyvault-kms-key-vault-network-access` parameter not being correctly applied during cluster creation and updates
 
 19.0.0b7
 +++++++
